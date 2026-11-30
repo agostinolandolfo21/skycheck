@@ -1,24 +1,24 @@
 {
+  "id": "/skycheck/",
   "name": "SkyCheck - App Meteo",
   "short_name": "SkyCheck",
-  "description": "Il tuo meteo in tempo reale con previsioni, mappa e qualità dell'aria",
-  "start_url": "/skycheck/",
+  "description": "Il tuo meteo in tempo reale con previsioni orarie e a 7 giorni, radar della pioggia e qualità dell'aria",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#667eea",
-  "theme_color": "#667eea",
-  "orientation": "portrait-primary",
+  "background_color": "#4f5fd0",
+  "theme_color": "#4f5fd0",
+  "categories": ["weather", "utilities"],
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/narrow.png", "sizes": "540x960", "type": "image/png", "form_factor": "narrow", "label": "Meteo attuale e previsioni orarie" },
+    { "src": "screenshots/wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "SkyCheck su schermo largo" }
   ]
 }
