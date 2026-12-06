@@ -15,6 +15,10 @@ App meteo gratuita e installabile (PWA): previsioni orarie e a 7 giorni, radar d
 - °C/°F e km/h/mph
 - Funziona offline con gli ultimi dati salvati; installabile su Android, iOS e desktop
 
+## Widget iPhone
+
+Le PWA non possono fare widget su iOS. In [`widget/`](widget/) c'è uno script per l'app gratuita Scriptable che mostra il meteo di SkyCheck sulla schermata Home e sulla schermata di blocco: [guida all'installazione](widget/README.md).
+
 ## Struttura
 
 | File | Contenuto |
